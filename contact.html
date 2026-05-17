@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#000,#1a0000,#ff0000);
+  color:white;
+}
+
+header{
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.5);
+}
+
+.logo{
+  color:red;
+  font-size:30px;
+  font-weight:700;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+}
+
+.contact{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  padding:40px;
+}
+
+.contact h1{
+  font-size:55px;
+  color:red;
+  margin-bottom:30px;
+}
+
+form{
+  width:100%;
+  max-width:600px;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+input,
+textarea{
+  padding:15px;
+  border:none;
+  outline:none;
+  border-radius:10px;
+  background:#111;
+  color:white;
+}
+
+textarea{
+  resize:none;
+  height:160px;
+}
+
+button{
+  padding:15px;
+  border:none;
+  border-radius:40px;
+  background:red;
+  color:white;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+button:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 20px red;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">Portfolio</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="service.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="contact">
+
+<h1>Contact Me</h1>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</form>
+
+</section>
+
+</body>
+</html>

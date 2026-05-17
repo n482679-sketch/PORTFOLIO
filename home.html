@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#000,#1a0000,#ff0000);
+      color:white;
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 8%;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter:blur(10px);
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:700;
+      color:#ff2d2d;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ff2d2d;
+    }
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:80px 8%;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:300px;
+      animation:slideLeft 1s ease;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+    }
+
+    .hero-text span{
+      color:#ff2d2d;
+    }
+
+    .hero-text p{
+      margin-top:20px;
+      line-height:1.8;
+      color:#ddd;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      padding:14px 35px;
+      background:#ff0000;
+      border-radius:40px;
+      color:white;
+      text-decoration:none;
+      transition:0.4s;
+    }
+
+    .btn:hover{
+      transform:scale(1.1);
+      box-shadow:0 0 20px red;
+    }
+
+    .hero-img{
+      flex:1;
+      display:flex;
+      justify-content:center;
+      animation:slideRight 1s ease;
+    }
+
+    .hero-img img{
+      width:320px;
+      height:320px;
+      border-radius:50%;
+      border:6px solid red;
+      animation:float 4s infinite ease-in-out;
+      object-fit:cover;
+    }
+
+    @keyframes float{
+      0%,100%{
+        transform:translateY(0);
+      }
+      50%{
+        transform:translateY(-20px);
+      }
+    }
+
+    @keyframes slideLeft{
+      from{
+        opacity:0;
+        transform:translateX(-80px);
+      }
+      to{
+        opacity:1;
+        transform:translateX(0);
+      }
+    }
+
+    @keyframes slideRight{
+      from{
+        opacity:0;
+        transform:translateX(80px);
+      }
+      to{
+        opacity:1;
+        transform:translateX(0);
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+
+  <div class="logo">Portfolio</div>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+</header>
+
+<section class="hero">
+
+  <div class="hero-text">
+    <h1>Hello I'm <span>Your Name</span></h1>
+
+    <p>
+      Professional Web Developer creating modern animated websites
+      with beautiful UI and responsive design.
+    </p>
+
+    <a href="#" class="btn">Hire Me</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="https://i.imgur.com/2DhmtJ4.jpg">
+  </div>
+
+</section>
+
+</body>
+</html>

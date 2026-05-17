@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#000,#200000,#ff0000);
+  color:white;
+}
+
+header{
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.5);
+}
+
+.logo{
+  font-size:28px;
+  color:red;
+  font-weight:700;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+}
+
+.about{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:40px;
+}
+
+.content{
+  max-width:800px;
+  animation:fadeIn 1.5s ease;
+}
+
+.content h1{
+  font-size:55px;
+  color:red;
+  margin-bottom:20px;
+}
+
+.content p{
+  line-height:2;
+  color:#ddd;
+  font-size:18px;
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(50px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">Portfolio</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="service.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="about">
+
+<div class="content">
+
+<h1>About Me</h1>
+
+<p>
+I am a passionate frontend developer specializing in modern website
+designs with HTML, CSS and JavaScript. I create attractive interfaces,
+smooth animations and responsive layouts that deliver a professional
+user experience.
+</p>
+
+</div>
+
+</section>
+
+</body>
+</html>

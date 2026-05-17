@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#000,#1a0000,#ff0000);
+  color:white;
+}
+
+header{
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.5);
+}
+
+.logo{
+  color:red;
+  font-size:30px;
+  font-weight:700;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+}
+
+.services{
+  min-height:100vh;
+  padding:80px 8%;
+}
+
+.title{
+  text-align:center;
+  font-size:50px;
+  color:red;
+  margin-bottom:50px;
+}
+
+.container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.box{
+  background:rgba(255,255,255,0.05);
+  padding:35px;
+  border-radius:20px;
+  transition:0.4s;
+  border:1px solid rgba(255,0,0,0.3);
+}
+
+.box:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px red;
+}
+
+.box h2{
+  color:red;
+  margin-bottom:15px;
+}
+
+.box p{
+  color:#ddd;
+  line-height:1.8;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">Portfolio</div>
+
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="service.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="services">
+
+<h1 class="title">My Services</h1>
+
+<div class="container">
+
+<div class="box">
+<h2>Web Design</h2>
+<p>Modern responsive website design with attractive UI.</p>
+</div>
+
+<div class="box">
+<h2>Frontend Development</h2>
+<p>Professional websites using HTML CSS JavaScript.</p>
+</div>
+
+<div class="box">
+<h2>UI/UX Design</h2>
+<p>Clean user experience with smooth animations.</p>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
